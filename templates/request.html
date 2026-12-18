@@ -1,0 +1,43 @@
+<html>
+<head>
+    <title>Procure AI - Purchase Request</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Procure AI</h1>
+        <p>Purchase Request</p>
+    </header>
+
+    <main>
+        <h2>New Purchase Request</h2>
+
+        <form>
+            <label>Product Name</label>
+            <br><br>
+            <input type="text" placeholder="Enter product name">
+            <br><br>
+
+            <label>Quantity</label>
+            <br><br>
+            <input type="number" placeholder="Enter quantity">
+            <br><br>
+
+            <label>Estimated Price</label>
+            <br><br>
+            <input type="number" placeholder="Enter amount">
+            <br><br>
+
+            <label>Reason for Purchase</label>
+            <br><br>
+            <textarea placeholder="Enter reason"></textarea>
+            <br><br>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </main>
+
+</body>
+</html>

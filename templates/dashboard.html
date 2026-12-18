@@ -1,0 +1,35 @@
+<html>
+<head>
+    <title>Procure AI - Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Procure AI</h1>
+        <p>Employee Dashboard</p>
+    </header>
+
+    <main>
+        <h2>Welcome, Employee!</h2>
+
+        <p>Manage your procurement activities here.</p>
+
+        <h3>My Activities</h3>
+
+        <a href="{{ url_for('purchase_request') }}">
+    <button>New Purchase Request</button>
+</a>
+        <br><br>
+
+        <button>View My Requests</button>
+
+        <br><br>
+
+        <button>View Vendors</button>
+
+    </main>
+
+</body>
+</html>
